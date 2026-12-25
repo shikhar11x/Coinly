@@ -42,6 +42,8 @@ Scan receipts, log expenses by voice, track budgets across multiple accounts, an
 | Dashboard | Activity | Dark mode |
 | :---: | :---: | :---: |
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Activity](docs/screenshots/Activity.png) | ![Dark mode](docs/screenshots/Dark.png) |
+| AI assistant | Add transaction | Profile |
+| ![AI assistant](docs/screenshots/AI.png) | ![Add transaction options](docs/screenshots/Adding%20option.png) | ![Profile](docs/screenshots/Profile.png) |
 
 ---
 
