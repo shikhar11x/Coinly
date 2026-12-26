@@ -1,11 +1,11 @@
 {
-    "name": "expense_tracker",
-    "short_name": "expense_tracker",
+    "name": "Coinly",
+    "short_name": "Coinly",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Coinly - AI-powered personal finance tracker.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
