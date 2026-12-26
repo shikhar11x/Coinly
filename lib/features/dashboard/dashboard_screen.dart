@@ -11,6 +11,7 @@ import '../../core/theme.dart';
 import '../../core/ui_kit.dart';
 import '../accounts/accounts_providers.dart';
 import '../auth/auth_providers.dart';
+import '../bills/upcoming_bills_card.dart';
 import '../budgets/budget_providers.dart';
 import '../budgets/budget_sheet.dart';
 import '../receipt/scan_flow.dart';
@@ -94,6 +95,7 @@ class DashboardScreen extends ConsumerWidget {
                           child: _BentoRow(),
                         ),
                         const SizedBox(height: 14),
+                        const UpcomingBillsCard(),
                         const FadeSlideIn(
                           delay: Duration(milliseconds: 180),
                           child: _BreakdownCard(),
