@@ -8,6 +8,7 @@ import '../features/assistant/chat_screen.dart';
 import '../features/accounts/accounts_screen.dart';
 import '../features/auth/auth_screen.dart';
 import '../features/budgets/budgets_screen.dart';
+import '../features/export/export_screen.dart';
 import '../features/shell/app_shell.dart';
 import '../features/transactions/txn_draft.dart';
 import '../features/transactions/txn_form_screen.dart';
@@ -54,6 +55,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: '/budgets',
         builder: (context, state) => const BudgetsScreen(),
+      ),
+      GoRoute(
+        path: '/export',
+        builder: (context, state) => const ExportScreen(),
       ),
       GoRoute(
         path: '/transaction',
