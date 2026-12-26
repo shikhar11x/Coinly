@@ -1,6 +1,6 @@
 import 'dart:ui' show ImageFilter;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -26,7 +26,6 @@ class AppShell extends ConsumerStatefulWidget {
   @override
   ConsumerState<AppShell> createState() => _AppShellState();
 }
-
 class _AppShellState extends ConsumerState<AppShell> {
   bool _addOpen = false;
 
@@ -520,64 +519,6 @@ class _WideTile extends StatelessWidget {
             ),
             Icon(Icons.arrow_forward_rounded, size: 18, color: context.muted),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-// ============================================================
-// AI tab placeholder (real assistant comes later)
-// ============================================================
-
-class _AssistantSoon extends StatelessWidget {
-  const _AssistantSoon();
-
-  static const _samples = [
-    'How much did I spend on food?',
-    'Am I on track this month?',
-    'Biggest expense this week?',
-  ];
-
-  @override
-  Widget build(BuildContext context) {
-    return SafeArea(
-      child: Padding(
-        padding: const EdgeInsets.only(bottom: 90),
-        child: EmptyState(
-          icon: Icons.auto_awesome_rounded,
-          title: 'AI assistant is coming',
-          subtitle: 'Soon you can ask things like:',
-          action: Wrap(
-            alignment: WrapAlignment.center,
-            spacing: 8,
-            runSpacing: 8,
-            children: [for (final q in _samples) _SampleChip(q)],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _SampleChip extends StatelessWidget {
-  const _SampleChip(this.text);
-  final String text;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(999),
-        border: Border.all(color: context.cs.outline),
-      ),
-      child: Text(
-        text,
-        style: TextStyle(
-          fontSize: 12,
-          fontWeight: FontWeight.w600,
-          color: context.muted,
         ),
       ),
     );
