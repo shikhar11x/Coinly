@@ -214,13 +214,22 @@ ThemeData buildTheme(Brightness brightness) {
     ),
 
     chipTheme: ChipThemeData(
-      showCheckmark: false,
       backgroundColor: scheme.surface,
-      selectedColor: isDark ? const Color(0xFF234A39) : AppColors.greenSoft,
-      side: BorderSide(color: border),
+      selectedColor: scheme.primaryContainer,
+      side: BorderSide(color: scheme.outline),
       shape: const StadiumBorder(),
+      showCheckmark: false,
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
-      labelStyle: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
+      labelStyle: WidgetStateTextStyle.resolveWith(
+        (states) => TextStyle(
+          fontSize: 13,
+          fontWeight: FontWeight.w600,
+          color: states.contains(WidgetState.selected)
+              ? scheme.onPrimaryContainer
+              : scheme.onSurface,
+        ),
+      ),
+      iconTheme: IconThemeData(color: scheme.onSurface, size: 16),
     ),
 
     progressIndicatorTheme: ProgressIndicatorThemeData(
