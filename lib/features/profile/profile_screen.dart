@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -169,6 +169,14 @@ class ProfileScreen extends ConsumerWidget {
                                 title: 'Budgets',
                                 subtitle: 'Monthly and per category',
                                 onTap: () => context.push('/budgets'),
+                              ),
+                              const Divider(indent: 66, endIndent: 14),
+                              _Row(
+                                icon: Icons.file_download_outlined,
+                                color: AppColors.orange,
+                                title: 'Export data',
+                                subtitle: 'CSV or PDF report',
+                                onTap: () => context.push('/export'),
                               ),
                             ],
                           ),
