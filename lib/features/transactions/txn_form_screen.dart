@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -37,7 +37,7 @@ class _TxnFormScreenState extends ConsumerState<TxnFormScreen> {
       widget.existing?.amount ?? widget.draft?.amount;
 
   late final _amount = TextEditingController(
-    text: _startAmount == null ? '' : _plain(_startAmount!),
+    text: _startAmount == null ? '' : _plain(_startAmount),
   );
   late final _desc = TextEditingController(
     text: widget.existing?.description ?? widget.draft?.description ?? '',
@@ -573,7 +573,7 @@ class _TxnFormScreenState extends ConsumerState<TxnFormScreen> {
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
         itemCount: accounts.length,
-        separatorBuilder: (_, __) => const SizedBox(width: 10),
+        separatorBuilder: (_, _) => const SizedBox(width: 10),
         itemBuilder: (context, i) {
           final a = accounts[i];
           return _AccountTile(
