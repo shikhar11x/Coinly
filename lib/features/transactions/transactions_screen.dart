@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/app_chip.dart';
 import '../../core/format.dart';
 import '../../core/theme.dart';
 import '../../core/ui_helpers.dart';
@@ -191,15 +192,10 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
   Widget _buildHeader(BuildContext context) {
     Widget chip(String label, bool selected, VoidCallback onTap) => Padding(
           padding: const EdgeInsets.only(right: 8),
-          child: ChoiceChip(
-            label: Text(label),
+          child: AppChip(
+            label: label,
             selected: selected,
-            labelStyle: TextStyle(
-              fontSize: 13,
-              fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
-              color: selected ? context.cs.onPrimaryContainer : context.muted,
-            ),
-            onSelected: (_) {
+            onTap: () {
               HapticFeedback.selectionClick();
               onTap();
             },
