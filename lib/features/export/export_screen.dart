@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../core/app_chip.dart';
 import '../../core/format.dart';
 import '../../core/supabase.dart';
 import '../../core/theme.dart';
@@ -239,11 +240,11 @@ class _ExportScreenState extends ConsumerState<ExportScreen> {
 
   Widget _chip(String label, bool selected, VoidCallback onTap,
       {IconData? icon}) {
-    return ChoiceChip(
-      avatar: icon == null ? null : Icon(icon, size: 16),
-      label: Text(label),
+    return AppChip(
+      label: label,
       selected: selected,
-      onSelected: (_) {
+      icon: icon,
+      onTap: () {
         HapticFeedback.selectionClick();
         onTap();
       },
