@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Coinly | AI money tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Sora:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="c1">
+        <div class="c2">
+            <nav class="c3"><strong class="c4">Coinly</strong><a href="#features">Features</a><a
+                    href="#screens">Screens</a><a href="#security">Security</a><a
+                    href="https://github.com/shikhar11x/coinly">GitHub</a></nav>
+            <header class="c5">
+                <div class="c6">
+                    <h1 class="c7">Bolo, scan karo, hisaab ho gaya.</h1>
+                    <p class="c8">Coinly is an AI-powered money tracker. Log expenses by voice or receipt, keep budgets
+                        across accounts, and ask questions in English, Hindi or Hinglish.</p>
+                    <div class="c9">
+                        <div class="c10" id="voice">“kal grocery pe 400 kharch kiye”</div>
+                        <div class="c11" id="result"><span><strong>Groceries</strong><br><span class="c12">Yesterday,
+                                    ready to review</span></span><strong class="c13">−₹400</strong></div>
+                    </div>
+                    <div class="c14"><a class="c15" href="https://github.com/shikhar11x/coinly">Get the source
+                            code</a><a class="c16" href="#screens">See the app</a></div>
+                </div>
+                <div class="c17"><img class="c18" data-float src="../docs/screenshots/Dark.png"
+                        alt="Coinly dashboard in dark mode">
+                </div>
+            </header>
+        </div>
+        <div id="features"></div>
+        <section class="c19">
+            <div class="c20">
+                <div class="c21">
+                    <h2 class="c22">Add a transaction the way that suits you</h2>
+                    <p class="c23">Photograph a bill, say it out loud, or type it. AI only fills a draft, so you check
+                        it before anything is saved.</p>
+                    <div class="c24">“spent 1.5k on shopping today”</div>
+                </div>
+                <div class="c17"><img class="c25" src="../docs/screenshots/Adding%20option.png"
+                        alt="Add transaction options"></div>
+            </div>
+        </section>
+        <section class="c26">
+            <div class="c27">
+                <div class="c21">
+                    <h2 class="c22">Ask your money a question</h2>
+                    <p class="c23">The assistant reads your own transactions, budgets and accounts, then answers in
+                        plain words.                        </p><img class="c28" src="../docs/screenshots/AI.png"
+                        alt="Chat asking about food spending and the richest account">
+                </div>
+                <div class="c17"><img class="c25" src="../docs/screenshots/Activity.png"
+                        alt="Activity list with search and filters">
+                </div>
+            </div>
+        </section>
+        <section class="c19">
+            <div class="c20">
+                <div class="c21">
+                    <h2 class="c22">Know where the month is heading</h2>
+                    <p class="c23">Set one monthly budget and optional category limits. Coinly shows what is left and
+                        projects your month-end spend.</p>
+                    <div class="c24">On track: about ₹4,243 by month end</div>
+                </div>
+                <div class="c17"><img class="c25" src="../docs/screenshots/budget.png"
+                        alt="Monthly budget at 71 percent"></div>
+            </div>
+        </section>
+        <section class="c26" id="screens">
+            <div class="c29">
+                <h2 class="c30">Everything else you need</h2>
+                <div class="c31">
+                    <div class="c32" data-card><img class="c33" src="../docs/screenshots/bankAccounts.png"
+                            alt="Accounts screen">
+                        <div>
+                            <h3 class="c34">Accounts</h3>
+                            <p class="c35">Cash, bank, card, savings and UPI wallets, with balances that update
+                                themselves.</p>
+                        </div>
+                    </div>
+                    <div class="c32" data-card><img class="c33" src="../docs/screenshots/Subscription.png"
+                            alt="Bills and subscriptions screen">
+                        <div>
+                            <h3 class="c34">Bills and subscriptions</h3>
+                            <p class="c35">See rent, EMIs and subscriptions, and what is due this week.</p>
+                        </div>
+                    </div>
+                    <div class="c32" data-card><img class="c33" src="../docs/screenshots/export%20data.png"
+                            alt="Export screen">
+                        <div>
+                            <h3 class="c34">Export</h3>
+                            <p class="c35">Share a CSV or PDF report for a month, a financial year or any range.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="c36">Also inside: savings goals, split expenses, and light, dark and system themes.</p>
+            </div>
+        </section>
+        <section class="c19" id="security">
+            <div class="c37">
+                <h2 class="c22">Your data stays yours</h2>
+                <div class="c38">
+                    <div class="c39">
+                        <h3 class="c40">Row level security</h3>
+                        <p class="c41">Every table is locked so users can only read and write their own rows.</p>
+                    </div>
+                    <div class="c39">
+                        <h3 class="c40">Keys stay on the server</h3>
+                        <p class="c41">The Gemini key lives in Supabase Edge Functions, never in the app.</p>
+                    </div>
+                    <div class="c39">
+                        <h3 class="c40">Fair AI limits</h3>
+                        <p class="c41">30 AI actions per user per day. Failures that are not your fault are refunded.
+                        </p>
+                    </div>
+                </div>
+                <p class="c42">AI features send receipt images, voice transcripts and assistant data to Google Gemini.
+                </p>
+                <p class="c43"><strong>Built with</strong> Flutter, Riverpod, Supabase (Postgres, Auth, Edge Functions)
+                    and Google Gemini.</p>
+            </div>
+        </section>
+        <footer class="c44">
+            <div class="c45">
+                <h2 class="c22">Free and open source</h2>
+                <p class="c8">Coinly is MIT licensed. Clone it, connect your own Supabase project and run it.</p><a
+                    class="c15" href="https://github.com/shikhar11x/coinly">View on GitHub</a>
+                <p class="c46"><a class="builder" href="https://github.com/shikhar11x" target="_blank"
+                        rel="noopener"><img src="pfp.png" alt="Profile photo of Shikhar" width="96"
+                            height="96"><span>Built by
+                            <strong>@shikhar11x</strong></span></a></p>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
