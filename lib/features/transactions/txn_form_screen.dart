@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
+import '../../core/app_chip.dart';
 import '../../core/format.dart';
 import '../../core/theme.dart';
 import '../../core/ui_helpers.dart';
@@ -596,21 +597,21 @@ class _TxnFormScreenState extends ConsumerState<TxnFormScreen> {
       spacing: 8,
       runSpacing: 8,
       children: [
-        ChoiceChip(
-          label: const Text('Today'),
+        AppChip(
+          label: 'Today',
           selected: isToday,
-          onSelected: (_) => _setDay(now),
+          onTap: () => _setDay(now),
         ),
-        ChoiceChip(
-          label: const Text('Yesterday'),
+        AppChip(
+          label: 'Yesterday',
           selected: isYesterday,
-          onSelected: (_) => _setDay(now.subtract(const Duration(days: 1))),
+          onTap: () => _setDay(now.subtract(const Duration(days: 1))),
         ),
-        ChoiceChip(
-          avatar: const Icon(Icons.calendar_today_outlined, size: 15),
-          label: Text(custom ? DateFormat('d MMM y').format(_date) : 'Pick date'),
+        AppChip(
+          icon: Icons.calendar_today_outlined,
+          label: custom ? DateFormat('d MMM y').format(_date) : 'Pick date',
           selected: custom,
-          onSelected: (_) => _pickDate(),
+          onTap: _pickDate,
         ),
       ],
     );
