@@ -5,6 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Coinly | AI money tracker</title>
+    <link rel="icon" type="image/png" href="icon.png">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Sora:wght@700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -13,7 +14,8 @@
 <body>
     <div class="c1">
         <div class="c2">
-            <nav class="c3"><strong class="c4"><span class="brand-mark">C</span>Coinly</strong><a
+            <nav class="c3"><strong class="c4"><img class="brand-mark" src="icon.png" alt="" width="34"
+                    height="34">Coinly</strong><a
                     href="#features">Features</a><a href="#screens">Screens</a><a href="#security">Security</a><a
                     href="https://github.com/shikhar11x/coinly">GitHub</a></nav>
             <header class="c5">
@@ -36,8 +38,32 @@
                         <span>Private by design</span>
                     </div>
                 </div>
-                <div class="c17"><img class="c18" data-float src="screenshots/Dark.png"
-                        alt="Coinly dashboard in dark mode">
+                <div class="c17">
+                    <div class="hero-phone-carousel" data-phone-carousel role="region"
+                        aria-roledescription="carousel" aria-label="Coinly app screenshots">
+                        <div class="phone-device" data-float>
+                            <span class="phone-volume-button" aria-hidden="true"></span>
+                            <span class="phone-power-button" aria-hidden="true"></span>
+                            <div class="phone-screen">
+                                <img id="phone-slide" src="screenshots/Dark.png"
+                                    alt="Coinly dashboard in dark mode">
+                            </div>
+                        </div>
+                        <div class="phone-carousel-controls" aria-label="Screenshot controls">
+                            <button class="phone-nav" type="button" data-phone-prev
+                                aria-label="Previous app screen"><span aria-hidden="true">‹</span></button>
+                            <div class="phone-carousel-info">
+                                <span class="phone-carousel-caption" id="phone-caption">Dashboard · dark mode</span>
+                                <span class="phone-carousel-counter" id="phone-counter">01 / 12</span>
+                            </div>
+                            <button class="phone-nav" type="button" data-phone-next
+                                aria-label="Next app screen"><span aria-hidden="true">›</span></button>
+                            <button class="phone-playback" type="button" data-phone-toggle aria-pressed="false"
+                                aria-label="Pause slideshow">Pause</button>
+                        </div>
+                        <span class="visually-hidden" id="phone-announcement" aria-live="polite"
+                            aria-atomic="true"></span>
+                    </div>
                 </div>
             </header>
         </div>
@@ -134,15 +160,41 @@
                     and Google Gemini.</p>
             </div>
         </section>
-        <footer class="c44">
-            <div class="c45">
-                <h2 class="c22">Free and open source</h2>
-                <p class="c8">Coinly is MIT licensed. Clone it, connect your own Supabase project and run it.</p><a
-                    class="c15" href="https://github.com/shikhar11x/coinly">View on GitHub</a>
-                <p class="c46"><a class="builder" href="https://github.com/shikhar11x" target="_blank"
-                        rel="noopener"><img src="pfp.png" alt="Profile photo of Shikhar" width="96"
-                            height="96"><span>Built by
-                            <strong>@shikhar11x</strong></span></a></p>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-panel">
+                    <div class="footer-identity">
+                        <strong class="footer-logo"><img class="brand-mark" src="icon.png" alt="" width="34"
+                                height="34">Coinly</strong>
+                        <p class="footer-note">A calmer, clearer way to stay on top of your money.</p>
+                        <a class="footer-author" href="https://github.com/shikhar11x" target="_blank"
+                            rel="noopener">
+                            <img src="pfp.png" alt="Profile photo of Shikhar" width="56" height="56">
+                            <span><small>Built by</small><strong>@shikhar11x</strong></span>
+                            <span class="footer-author-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <div class="footer-cta">
+                        <p class="footer-eyebrow"><span></span> FREE AND OPEN SOURCE</p>
+                        <h2 class="footer-heading">Make your money<br><span>make sense.</span></h2>
+                        <p class="footer-description">Coinly is MIT licensed. Clone it, connect your own Supabase
+                            project and make it yours.</p>
+                        <a class="footer-source" href="https://github.com/shikhar11x/coinly" target="_blank"
+                            rel="noopener">
+                            Explore the source
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>Open-source personal finance, built for you.</p>
+                    <nav class="footer-nav" aria-label="Footer navigation">
+                        <a href="#features">Features</a>
+                        <a href="#screens">Screens</a>
+                        <a href="#security">Security</a>
+                        <a href="https://github.com/shikhar11x/coinly" target="_blank" rel="noopener">GitHub</a>
+                    </nav>
+                </div>
             </div>
         </footer>
     </div>
